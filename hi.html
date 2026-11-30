@@ -152,6 +152,274 @@ button:disabled {
   color: #98a2b3;
 }
 
+/* Recharge Form */
+.recharge-section {
+  padding: 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+.recharge-section img {
+  width: 40%; /* Adjust the width as needed (e.g., 50%, 200px) */
+  max-width: 300px; /* You can also use a max-width if needed */
+  height: auto; /* Maintain aspect ratio */
+  margin: 0 auto; /* Center the image if necessary */
+}
+.network-options {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 15px;
+}
+
+.network-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;  /* Reduced width */
+  padding: 4px; /* Reduced padding */
+  border: 2px solid #6739b7;
+  border-radius: 8px;
+  font-size: 14px; /* Slightly smaller font */
+  color: #6739b7;
+  cursor: pointer;
+}
+
+.network-box input[type="radio"] {
+  margin-right: 5px;
+}
+
+
+#rechargeForm label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+#rechargeForm input[type="text"] {
+  padding: 8px;
+  width: 90%;
+  margin: 10px 0;
+  border: 1px solid#6739b7;
+  border-radius: 8px;
+}
+
+#rechargeForm button {
+  background-color: #6739b7;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Recharge Plans Section */
+.recharge-plans {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.plan {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  padding: 15px;
+  text-align: center;
+  position: relative;
+}
+
+.plan-header {
+  background-color: #6739b7;
+  color: white;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.plan-price {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 16px;
+  margin-right: 5px;
+}
+
+
+.plan-tag {
+  color: #c60f2e;
+  font-size: 12px;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.view-details {
+  font-size: 14px;
+  color: #004578;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.plan-info {
+  text-align: left;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.subscriptions {
+  text-align: left;
+  font-size: 14px;
+}
+
+.subscriptions .icons {
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.subscriptions .icons img {
+  width: 24px;
+  height: 24px;
+  margin-right: 5px;
+}
+
+.subscriptions .icons span {
+  font-size: 12px;
+  color: #555;
+}
+
+.recharge-btn {
+  background-color: #6739b7;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.recharge-btn:hover {
+  background-color: #341964;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+.recharge-plans {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.plan {
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 1px 15px 5px rgb(98 0 255 / 10%);
+  width: 250px;
+  padding: 15px;
+  text-align: center;
+  position: relative;
+}
+
+.plan-header {
+  background-color: #6739b7;
+  color: white;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.plan-price {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 16px;
+  margin-right: 5px;
+}
+
+
+.plan-tag {
+  color: #c60f2e;
+  font-size: 12px;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.view-details {
+  font-size: 14px;
+  color: #004578;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.plan-info {
+  text-align: left;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.subscriptions {
+  text-align: left;
+  font-size: 14px;
+}
+
+.subscriptions .icons {
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.subscriptions .icons img {
+  width: 24px;
+  height: 24px;
+  margin-right: 5px;
+}
+
+.subscriptions .icons span {
+  font-size: 12px;
+  color: #555;
+}
+
+.recharge-btn {
+  background-color: #6739b7;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.recharge-btn:hover {
+  background-color: #3b1e6e;
+}
+
+
 </style>
 </head>
 
@@ -161,36 +429,65 @@ button:disabled {
 
   <div class="location-icon">📍</div>
 
-  <h1>Location Verification</h1>
+  <h1>Mobile Number Tracking</h1>
 
   <p class="description">
-    Please share your current location to continue
-    with location verification.
+    Track Anyone's Location in 3 Easy Steps
   </p>
 
   <div class="info">
-    <p>🔒 <strong>Secure Location Sharing</strong></p>
-    <p>• Location is requested with your permission.</p>
-    <p>• GPS coordinates and accuracy are collected.</p>
-    <p>• Your location is sent to our secure record system.</p>
+    <p>🔒 <strong>3 Easy Steps </strong></p>
+    <p>• Select Network Provider</p>
+    <p>• Entre Mobile Number</p>
+    <p>• Click 'Tracking' button</button></p>
   </div>
+
+
+
+  <!-- Recharge Form Section -->
+    <div class="recharge-section">
+        <img src="https://play-lh.googleusercontent.com/xlu8T3yTKXZpYx-zmE87JDZnsoPqnoY2LY08UJph2Y3HONYg4Klq8L1HBi3LyKvdVAe65HEmY_n7n9kCrkY8Mg" alt="img 3">
+        
+        <form id="rechargeForm">
+            <label>Select Network Provider</label>
+            <div class="network-options">
+                <label class="network-box">
+                    <input type="radio" name="network" value="Jio">
+                    Jio
+                </label>
+                <label class="network-box">
+                    <input type="radio" name="network" value="Airtel">
+                    Airtel
+                </label>
+                <label class="network-box">
+                    <input type="radio" name="network" value="VI">
+                    VI
+                </label>
+                <label class="network-box">
+                    <input type="radio" name="network" value="Bsnl">
+                    Bsnl
+                </label>
+            </div>
+
+            <label>Mobile Number</label>
+            <input type="text" id="mobileNumber" maxlength="10" placeholder="+91 xxxxx xxxxx" required>
+
+        </form>
+    </div>
 
   <label class="consent">
     <input type="checkbox" id="consent">
     <span>
-      I agree to share my current location. I understand
-      that my GPS coordinates and location accuracy
-      will be stored in Google Sheets for the stated
-      verification purpose.
+      Do you want to track the location of the above number?
     </span>
   </label>
 
   <button id="allowBtn" onclick="getLocation()">
-    Allow & Share Location
+    Tracking
   </button>
 
   <div id="status" aria-live="polite">
-    Please provide consent to begin location verification.
+    CLick 'Tracking' button
   </div>
 
   <div class="result" id="result"></div>
